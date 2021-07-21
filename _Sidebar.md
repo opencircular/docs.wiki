@@ -1,7 +1,7 @@
 <details>
   <summary>Home</summary>
 
-  * [Subpage](#Subpage)
+  * [Subpage](#Page-2)
   * 2
 
 </details>
