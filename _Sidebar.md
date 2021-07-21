@@ -1,10 +1,11 @@
 <details>
-  <summary>[Home](https://github.com/opencircular/docs/wiki/Home)</summary>
+  <summary>Home</summary>
 
   * [Subpage](https://github.com/opencircular/docs/wiki/Page-2)
   * 
 
 </details>
 
-* two
-* three
+<details>
+  <summary>Two</summary>
+</details>
