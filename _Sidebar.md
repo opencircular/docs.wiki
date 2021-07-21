@@ -1,7 +1,7 @@
 <details>
   <summary>Home</summary>
 
-  * [Subpage](#Page-2)
+  * [Subpage](https://github.com/opencircular/docs/wiki/Page-2)
   * 2
 
 </details>
